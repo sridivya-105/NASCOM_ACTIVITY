@@ -1,0 +1,21 @@
+expense_id,category,amount,payment_method,expense_date,description,city,month,month_number,day,expense_level,amount_normalized
+1,Food,250.0,UPI,2026-01-03,Groceries,Hyderabad,January,1,3,Low,0.0625
+2,Travel,120.0,Cash,2026-01-06,Auto ride,Hyderabad,January,1,6,Low,0.0
+3,Shopping,899.0,Debit Card,2026-01-09,Clothing,Secunderabad,January,1,9,Medium,0.3747
+4,Bills,799.0,UPI,2026-01-12,Internet bill,Hyderabad,January,1,12,Medium,0.3266
+5,Education,450.0,Debit Card,2026-01-17,Books and stationery,Hyderabad,January,1,17,Low,0.1587
+6,Health,350.0,UPI,2026-01-23,Pharmacy purchase,Secunderabad,January,1,23,Low,0.1106
+7,Entertainment,500.0,Credit Card,2026-01-28,Movie and snacks,Hyderabad,January,1,28,Medium,0.1828
+8,Food,180.0,Cash,2026-02-02,Lunch,Hyderabad,February,2,2,Low,0.0289
+9,Travel,650.0,UPI,2026-02-05,Fuel,Secunderabad,February,2,5,Medium,0.2549
+10,Shopping,1499.0,Credit Card,2026-02-10,Footwear,Hyderabad,February,2,10,High,0.6633
+11,Bills,299.0,UPI,2026-02-14,Mobile recharge,Hyderabad,February,2,14,Low,0.0861
+12,Food,320.0,Debit Card,2026-02-19,Dinner at cafe,Hyderabad,February,2,19,Low,0.0962
+13,Education,999.0,UPI,2026-02-24,Online course,Secunderabad,February,2,24,Medium,0.4228
+14,Health,600.0,Cash,2026-02-27,Doctor consultation,Hyderabad,February,2,27,Medium,0.2309
+15,Travel,250.0,UPI,2026-03-03,Metro and bus fare,Hyderabad,March,3,3,Low,0.0625
+16,Food,450.0,UPI,2026-03-08,Food delivery,Hyderabad,March,3,8,Low,0.1587
+17,Shopping,2199.0,Debit Card,2026-03-13,Household items,Secunderabad,March,3,13,High,1.0
+18,Bills,999.0,Credit Card,2026-03-18,Electricity bill,Hyderabad,March,3,18,Medium,0.4228
+19,Entertainment,350.0,Cash,2026-03-24,Game subscription,Hyderabad,March,3,24,Low,0.1106
+20,Food,280.0,UPI,2026-03-30,Groceries,Secunderabad,March,3,30,Low,0.077
